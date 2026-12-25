@@ -27,7 +27,8 @@
     ├── publication/   # 论文 PDF
     ├── patents/       # 专利 PDF
     ├── softness/      # 软著 PDF
-    └── standard/      # 标准 PDF
+    ├── standard/      # 标准 PDF
+    └── awards/        # 获奖证书 PDF
 ```
 
 ## 功能实现要点

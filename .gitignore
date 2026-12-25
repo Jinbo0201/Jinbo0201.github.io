@@ -1,6 +1,7 @@
 # IDE 配置
 /.idea/
 /.vscode/
+/.trae/
 *.iml
 *.iws
 *.ipr
